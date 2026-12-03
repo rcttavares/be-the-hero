@@ -25,5 +25,8 @@
     "supertest": "^7.2.2",
     "vite": "^8",
     "vitest": "^5.1.0"
+  },
+  "resolutions": {
+    "tar": "^8.0.2"
   }
 }
